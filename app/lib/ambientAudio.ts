@@ -68,7 +68,7 @@ function createNoiseBuffer(context: AudioContext, color: NoiseColor): AudioBuffe
   return buffer;
 }
 
-/** Builds the noise/filter/LFO graph for one ambient sound and connects it to `gain`. */
+
 function connectVoice(
   type: SoundType,
   context: AudioContext,
